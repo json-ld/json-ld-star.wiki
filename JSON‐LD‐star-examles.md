@@ -14,7 +14,7 @@ Use `@triple` who's value MUST encode a single triple
     "@triple": {
       "@id": "bob",
       "age": 42
-    },
+    }
   },
   "certainty": 0.8
 }
@@ -163,5 +163,5 @@ This describes the equivalent of the following Triple-star:
 
 ```turtle
 PREFIX : <http://example.org/>
-:bob :age 42 {| :certainty 0.8e0 ~ :r |} .
+:bob :age 42  ~ :r {| :certainty 0.8e0 |} .
 ```
