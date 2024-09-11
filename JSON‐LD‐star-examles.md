@@ -24,7 +24,7 @@ This describes the equivalent of the following Triple-star:
 
 ```turtle
 PREFIX : <http://example.org/>
-[  :value <<( :bob :age 42 ))>>; :certainty 0.8e0 .
+[ :value <<( :bob :age 42 )>> ; :certainty 0.8e0 ] .
 ```
 
 Generally `@triple` should not be used directly, as it corresponds to a [triple term](https://www.w3.org/TR/rdf12-concepts/#dfn-triple-term) in [RDF-star](https://www.w3.org/TR/rdf12-concepts/), which is intended to be used as part of a [reifying triple](https://www.w3.org/TR/rdf12-concepts/#dfn-reifying-triple).
@@ -102,8 +102,9 @@ This describes the equivalent of the following Triple-star:
 
 ```turtle
 PREFIX : <http://example.org/>
-<< :bob ::name "Bob" ~ :r >> :certainty 0.8e0 .
-<< :bob :age 42 ~ :r >> :certainty 0.8e0 .
+<< :bob :name "Bob" ~ :r >> .
+<< :bob :age 42 ~ :r >> .
+:r :certainty 0.8e0 .
 ```
 
 
@@ -131,7 +132,7 @@ This describes the equivalent of the following Triple-star:
 
 ```turtle
 PREFIX : <http://example.org/>
-:bob :age 42 {{| :certainty 0.8e0 ||} .
+:bob :age 42 {| :certainty 0.8e0 |} .
 ```
 
 ### Named reifiers for annotations
@@ -162,5 +163,5 @@ This describes the equivalent of the following Triple-star:
 
 ```turtle
 PREFIX : <http://example.org/>
-:bob :age 42 {{| :certainty 0.8e0 ~ :r ||} .
+:bob :age 42 {| :certainty 0.8e0 ~ :r |} .
 ```
